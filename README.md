@@ -16,7 +16,6 @@ A **responsive coffee shop website** built with **HTML, CSS, and JavaScript**. I
 - **JavaScript (Vanilla)** — interactivity & DOM manipulation.  
 - **Font Awesome & Ionicons** — icon sets for UI elements.  
 - **Google Fonts (Inter)** — typography styling.
-- **Built with HTML, CSS and JavaScript.** 
 
 ## 📂 Project Structure
 ```
